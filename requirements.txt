@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+instaloader
+sqlalchemy
+passlib[bcrypt]
+python-jose
