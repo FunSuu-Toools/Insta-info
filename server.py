@@ -29,9 +29,9 @@ app.add_middleware(
 # -----------------------------
 
 ACCOUNTS = [
-    {"username": "funstoolinstaacc1", "password": "FunSToolInstaAccPass1"},
-    {"username": "funstoolinstaacc2", "password": "FunSToolInstaAccPass1"},
-    {"username": "funstoolinstaacc3", "password": "FunSToolInstaAccPass1"},
+    {"username": "docoge4623", "password": "FunSToolInstaAccPass1"},
+#    {"username": "funstoolinstaacc2", "password": "FunSToolInstaAccPass1"},
+#    {"username": "funstoolinstaacc3", "password": "FunSToolInstaAccPass1"},
 ]
 
 CURRENT_INDEX_FILE = "last_used_account.txt"
@@ -183,4 +183,5 @@ def analytics(x_api_key: str = Header(...)):
 if __name__ == "__main__":
     import uvicorn
     port = int(os.environ.get("PORT", 10000))
+
     uvicorn.run("server:app", host="0.0.0.0", port=port)
